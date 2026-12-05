@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"chatvoice","version":"1.0.0","name":"Chat Voice","environment":"client",
+"description":"Speaks your chat messages through Simple Voice Chat. Open with /tts",
+"entrypoints":{"client":["dev.chatvoice.ChatVoice"],"voicechat":["dev.chatvoice.VoicePlugin"]},
+"depends":{"fabricloader":">=0.18.0","minecraft":"~1.21.11","fabric-api":"*","voicechat":"*"}}
